@@ -86,6 +86,24 @@ I'm currently working on [AdvancedArmorStands](https://github.com/Parsa3323/Adva
       </td>
     </tr>    <tr>
       <td>
+        <a href="https://github.com/Parsa3323/Leonida">
+          <b>Leonida</b>
+        </a>
+      </td>
+      <td>
+        <img alt="Stars" src="https://img.shields.io/github/stars/Parsa3323/Leonida?style=flat-square&labelColor=343b41">
+      </td>
+      <td>
+        <img alt="Forks" src="https://img.shields.io/github/forks/Parsa3323/Leonida?style=flat-square&labelColor=343b41">
+      </td>
+      <td>
+        <img alt="Issues" src="https://img.shields.io/github/issues/Parsa3323/Leonida?style=flat-square&labelColor=343b41">
+      </td>
+      <td>
+        <img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/Parsa3323/Leonida?style=flat-square&labelColor=343b41">
+      </td>
+    </tr>    <tr>
+      <td>
         <a href="https://github.com/Parsa3323/RepoWiper">
           <b>RepoWiper</b>
         </a>
@@ -137,24 +155,6 @@ I'm currently working on [AdvancedArmorStands](https://github.com/Parsa3323/Adva
       </td>
       <td>
         <img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/Parsa3323/Rabity?style=flat-square&labelColor=343b41">
-      </td>
-    </tr>    <tr>
-      <td>
-        <a href="https://github.com/Parsa3323/MenuLobby">
-          <b>MenuLobby</b>
-        </a>
-      </td>
-      <td>
-        <img alt="Stars" src="https://img.shields.io/github/stars/Parsa3323/MenuLobby?style=flat-square&labelColor=343b41">
-      </td>
-      <td>
-        <img alt="Forks" src="https://img.shields.io/github/forks/Parsa3323/MenuLobby?style=flat-square&labelColor=343b41">
-      </td>
-      <td>
-        <img alt="Issues" src="https://img.shields.io/github/issues/Parsa3323/MenuLobby?style=flat-square&labelColor=343b41">
-      </td>
-      <td>
-        <img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/Parsa3323/MenuLobby?style=flat-square&labelColor=343b41">
       </td>
     </tr>
   </tbody>
@@ -221,8 +221,8 @@ I'm currently working on [AdvancedArmorStands](https://github.com/Parsa3323/Adva
 <!-- PINNED_PROJECTS_END -->
 
 <p align="center">
-  Last generated: December 12, 2026 at 02:00 UTC<br>
-  Next generation: December 12, 2026 at 03:00 UTC
+  Last generated: December 12, 2026 at 17:34 UTC<br>
+  Next generation: December 12, 2026 at 18:00 UTC
 </p>
 
 <p align="center">
